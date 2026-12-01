@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "index": "index-v2",
+  "sha256": "b37c2027ba936f3ca56b05eddf1c79b3e5fc37f965d84d98e90520fc42f8fd8b",
+  "bytes": 6920,
+  "count": 824,
+  "generated": "2026-12-01T04:23:56Z",
+  "source_revision": "9ebedae59c6e66a93590216815a4dd097f248975",
+  "run_id": "46575263143",
+  "repository": "relaton/relaton-data-ccsds"
+}

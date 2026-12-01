@@ -6310,6 +6310,14 @@
   :file: data/ccsds-902-4-b-1.yaml
 - :id:
     :publisher: CCSDS
+    :number: '902'
+    :book_color: B
+    :part: 9
+    :retired: false
+    :edition: '1'
+  :file: data/ccsds-902-9-b-1.yaml
+- :id:
+    :publisher: CCSDS
     :number: '910'
     :book_color: G
     :part: 0
