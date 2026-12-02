@@ -5317,13 +5317,6 @@
   :file: data/ccsds-902-4-b-1.yaml
 - :id:
     _type: pubid:ccsds:base
-    number: '902'
-    part: '9'
-    edition: '1'
-    type: B
-  :file: data/ccsds-902-9-b-1.yaml
-- :id:
-    _type: pubid:ccsds:base
     number: '910'
     part: '0'
     edition: '2'
