@@ -2260,6 +2260,21 @@
   :file: data/ccsds-231-0-b-3.yaml
 - :id:
     :publisher: CCSDS
+    :number: '1'
+    :book_color: ''
+    :part: 0
+    :retired: false
+    :base:
+      :publisher: CCSDS
+      :number: '231'
+      :book_color: B
+      :part: 0
+      :retired: false
+      :edition: '4'
+    :type: corrigendum
+  :file: data/ccsds-231-0-b-4-cor-1.yaml
+- :id:
+    :publisher: CCSDS
     :number: '231'
     :book_color: B
     :part: 0

@@ -1771,6 +1771,16 @@
     type: B
   :file: data/ccsds-231-0-b-4.yaml
 - :id:
+    _type: pubid:ccsds:corrigendum
+    number: '1'
+    base:
+      _type: pubid:ccsds:base
+      number: '231'
+      part: '0'
+      edition: '4'
+      type: B
+  :file: data/ccsds-231-0-b-4-cor-1.yaml
+- :id:
     _type: pubid:ccsds:base
     number: '231'
     part: '1'

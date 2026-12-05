@@ -11,7 +11,7 @@ source:
 - type: pdf
   content: https://ccsds.org/wp-content/uploads/gravity_forms/5-448e85c647331d9cbaf66c096458bdd5/2026/07/231x0b4e1c1_tc2601.pdf
 docidentifier:
-- content: CCSDS 231.0-B-4 Cor.1
+- content: CCSDS 231.0-B-4 Cor. 1
   type: CCSDS
   primary: true
 date:
