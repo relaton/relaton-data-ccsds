@@ -2912,6 +2912,14 @@
     :publisher: CCSDS
     :number: '350'
     :book_color: G
+    :part: 13
+    :retired: false
+    :edition: '1'
+  :file: data/ccsds-350-13-g-1.yaml
+- :id:
+    :publisher: CCSDS
+    :number: '350'
+    :book_color: G
     :part: 2
     :retired: true
     :edition: '1'
