@@ -2297,6 +2297,13 @@
 - :id:
     _type: pubid:ccsds:base
     number: '350'
+    part: '13'
+    edition: '1'
+    type: G
+  :file: data/ccsds-350-13-g-1.yaml
+- :id:
+    _type: pubid:ccsds:base
+    number: '350'
     part: '2'
     edition: '1'
     type: G
