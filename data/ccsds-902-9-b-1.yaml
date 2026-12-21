@@ -34,11 +34,7 @@ edition:
 abstract:
 - language: en
   script: Latn
-  content: "<p>The CCSDS Service Management Utilization Request Formats (SMURF) Recommended
-    Standard (CCSDS 902.9-B-1) defines common data formats for submitting service
-    management requests to space communications service providers. It covers five
-    types of requests: Communication Planning Requests, Report Requests, Data Entity
-    Requests, Service Package Requests, and Submission Requests.</p>\n"
+  content: "<p>The CCSDS Service Management Utilization Request Formats (SMURF) Recommended Standard (CCSDS 902.9-B-1) defines common data formats for submitting service management requests to space communications service providers. It covers five types of requests: Communication Planning Requests, Report Requests, Data Entity Requests, Service Package Requests, and Submission Requests.</p>\n"
 status:
   stage:
     content: published
