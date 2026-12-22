@@ -35,7 +35,10 @@ edition:
 abstract:
 - language: en
   script: Latn
-  content: "<p>This Recommended Practice defines the SOIS Specification for Dictionary ofnTerms (DoT) for Electronic Data Sheet (EDS). The SOIS DoT provides thenvocabulary for electronically defining the interfaces offered by flightncomponents such as sensors, actuators, and software components over the SOISnServices.</p>\n"
+  content: "<p>This Recommended Practice defines the SOIS Specification for Dictionary
+    ofnTerms (DoT) for Electronic Data Sheet (EDS). The SOIS DoT provides thenvocabulary
+    for electronically defining the interfaces offered by flightncomponents such as
+    sensors, actuators, and software components over the SOISnServices.</p>\n"
 status:
   stage:
     content: published
