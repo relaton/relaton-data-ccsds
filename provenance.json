@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-ccsds",
   "workflow": "Crawler",
-  "run_id": "51157416499",
+  "run_id": "51422378239",
   "run_attempt": "1",
-  "source_revision": "b2400f067dbc81479a6ce972d1ebc4d2cf7dca84",
+  "source_revision": "1bcd5db350ef9a6e31371aa06f743a9951e6876e",
   "crawler": "bundle exec ruby crawler.rb",
-  "crawled_at": "2026-12-22T20:08:37Z"
+  "crawled_at": "2026-12-23T19:46:34Z"
 }
