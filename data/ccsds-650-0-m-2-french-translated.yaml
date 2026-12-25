@@ -55,6 +55,14 @@ relation:
     - content: CCSDS 650.0-M-2
       type: CCSDS
       primary: true
+- type: instanceOf
+  bibitem:
+    formattedref:
+      content: CCSDS 650.0-M-2
+    docidentifier:
+    - content: CCSDS 650.0-M-2
+      type: CCSDS
+      primary: true
 ext:
   doctype:
     content: practice

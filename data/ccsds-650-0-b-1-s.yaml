@@ -64,6 +64,14 @@ relation:
     - content: CCSDS 650.0-B-1-S - French Translated
       type: CCSDS
       primary: true
+- type: hasInstance
+  bibitem:
+    formattedref:
+      content: CCSDS 650.0-B-1-S - French Translated
+    docidentifier:
+    - content: CCSDS 650.0-B-1-S - French Translated
+      type: CCSDS
+      primary: true
 ext:
   doctype:
     content: standard

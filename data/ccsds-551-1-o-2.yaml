@@ -48,6 +48,14 @@ relation:
     - content: CCSDS 551.1-O-2 - Russian Translated
       type: CCSDS
       primary: true
+- type: hasInstance
+  bibitem:
+    formattedref:
+      content: CCSDS 551.1-O-2 - Russian Translated
+    docidentifier:
+    - content: CCSDS 551.1-O-2 - Russian Translated
+      type: CCSDS
+      primary: true
 ext:
   doctype:
     content: specification
