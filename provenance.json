@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-ccsds",
   "workflow": "Crawler",
-  "run_id": "52612815051",
+  "run_id": "52834054817",
   "run_attempt": "1",
-  "source_revision": "a8c49145eaf2c70443f96e707c1f43706e0ffe4a",
+  "source_revision": "e1d0c52e085e8f167901f392722ee4cf93a5eb09",
   "crawler": "bundle exec relaton-fetch ccsds",
-  "crawled_at": "2026-12-29T21:02:08Z"
+  "crawled_at": "2026-12-30T20:32:11Z"
 }

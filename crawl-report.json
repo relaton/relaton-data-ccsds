@@ -6,41 +6,31 @@
     "records_fetched": 0,
     "records_unchanged": 0,
     "records_written": 0,
-    "records_failed": 1,
+    "records_failed": 0,
     "records_unindexed": 0,
     "records_pruned": 0,
     "prune_refused": 0,
     "collisions": 0,
-    "sources_fetched": 0,
-    "files_written": 0
+    "sources_fetched": 1,
+    "files_written": 826
   },
   "timings": {},
-  "upstream_errors": {
-    "HttpError": 1
-  },
+  "upstream_errors": {},
   "lists": {
-    "failed": [
-      {
-        "id": "ccsds",
-        "url": "https://ccsds.org/publications/ccsdsallpubs/",
-        "phase": "fetch",
-        "error": "HttpError",
-        "message": "HTTP 403"
-      }
-    ],
+    "failed": [],
     "unindexed": [],
     "pruned": [],
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-29T21:01:48+00:00",
-  "finished_at": "2026-12-29T21:02:08+00:00",
-  "duration_seconds": 20.069,
+  "started_at": "2026-12-30T20:31:42+00:00",
+  "finished_at": "2026-12-30T20:32:11+00:00",
+  "duration_seconds": 28.18,
   "version": 1,
   "dataset": "ccsds",
   "repository": "relaton/relaton-data-ccsds",
-  "run_id": "52612815051",
-  "source_revision": "a8c49145eaf2c70443f96e707c1f43706e0ffe4a",
+  "run_id": "52834054817",
+  "source_revision": "e1d0c52e085e8f167901f392722ee4cf93a5eb09",
   "options": {
     "output": ".",
     "limit": null,
